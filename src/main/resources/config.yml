@@ -1,0 +1,79 @@
+# ============================================================
+#  PinkShop config   (edit, then run /pinkshop reload)
+# ============================================================
+
+economy:
+  # Only used when no Vault economy is installed (built-in economy).
+  starting-balance: 0
+
+# ---------------- /shop ----------------
+# category -> icon, then items as MATERIAL: price for ONE item
+categories:
+  End:
+    icon: END_STONE
+    items: {ENDER_CHEST: 500, ENDER_PEARL: 50, END_STONE: 5, CHORUS_FRUIT: 10, SHULKER_SHELL: 1500}
+  Nether:
+    icon: NETHERRACK
+    items: {BLAZE_ROD: 60, NETHER_WART: 15, MAGMA_BLOCK: 10, QUARTZ: 8, ANCIENT_DEBRIS: 800, NETHERITE_SCRAP: 1000, NETHERITE_INGOT: 5000}
+  Gear:
+    icon: TOTEM_OF_UNDYING
+    items: {TOTEM_OF_UNDYING: 1000, OBSIDIAN: 30, END_CRYSTAL: 200, GOLDEN_APPLE: 100, EXPERIENCE_BOTTLE: 25, RESPAWN_ANCHOR: 300, GLOWSTONE: 20}
+  Food:
+    icon: COOKED_BEEF
+    items: {COOKED_BEEF: 5, BREAD: 3, GOLDEN_CARROT: 12, APPLE: 3, COOKED_CHICKEN: 4}
+
+# ---------------- /sell ----------------
+sell:
+  # Anything in the /shop can be sold for (shop price x ratio).
+  shop-ratio: 0.5
+
+# Extra sell prices (price for ONE item). These override the ratio above.
+sell-prices:
+  DIAMOND: 150
+  EMERALD: 100
+  NETHERITE_INGOT: 2500
+  GOLD_INGOT: 30
+  IRON_INGOT: 20
+  COPPER_INGOT: 6
+  COAL: 5
+  WHEAT: 2
+  CARROT: 2
+  POTATO: 2
+  COBBLESTONE: 1
+  OAK_LOG: 3
+  BONE: 3
+  GUNPOWDER: 8
+  STRING: 3
+  ROTTEN_FLESH: 1
+
+# ---------------- /rtp ----------------
+rtp:
+  cooldown: 60            # seconds between uses (0 = no cooldown)
+  worlds:                 # world folder name used for each dimension
+    overworld: world
+    nether: world_nether
+    end: world_the_end
+  radius:                 # distance from the world border center
+    overworld: {min: 200, max: 10000}
+    nether: {min: 100, max: 2000}
+    end: {min: 100, max: 1000}
+
+# ---------------- /tpa /tpahere ----------------
+tpa:
+  timeout: 60             # seconds before a request expires
+
+# ---------------- /ah ----------------
+ah:
+  max-listings: 10
+  min-price: 1
+  max-price: 1000000000000
+  tax-percent: 0          # % taken from the seller on each sale
+  expire-hours: 48        # unsold items go back to the seller (/ah claim). 0 = never
+
+# ---------------- homes ----------------
+homes:
+  max: 3
+
+# ---------------- /bounty ----------------
+bounty:
+  min: 100

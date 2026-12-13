@@ -1,0 +1,89 @@
+name: PinkShop
+version: 1.1.0
+main: me.alzubairking.pinkshop.PinkShop
+api-version: '1.21'
+author: alzubairking11
+softdepend: [Vault]
+commands:
+  shop:
+    description: Open the shop
+    usage: /shop
+  ah:
+    description: Auction house
+    usage: /ah [sell <price> | search <item> | claim | list]
+    aliases: [auction, auctionhouse]
+  tpa:
+    description: Ask to teleport to a player
+    usage: /tpa <player>
+  tpahere:
+    description: Ask a player (or everyone) to teleport to you
+    usage: /tpahere <player|all>
+  tpaccept:
+    description: Accept a teleport request
+    usage: /tpaccept [player]
+  tpdeny:
+    description: Deny a teleport request
+    usage: /tpdeny [player]
+  rtp:
+    description: Random teleport
+    usage: /rtp [overworld|nether|end]
+    aliases: [wild]
+  pay:
+    description: Send money to a player
+    usage: /pay <player> <amount>
+  bal:
+    description: Show your balance
+    usage: /bal [player]
+    aliases: [balance, money]
+  baltop:
+    description: Richest players
+    usage: /baltop
+  eco:
+    description: Admin economy command
+    usage: /eco <give|take|set> <player> <amount>
+  sell:
+    description: Sell items
+    usage: /sell [hand]
+  sethome:
+    description: Set a home
+    usage: /sethome [name]
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome <name>
+  homes:
+    description: List your homes
+    usage: /homes
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  setspawn:
+    description: Set the spawn point
+    usage: /setspawn
+  bounty:
+    description: Place or list bounties
+    usage: /bounty [list | <player> <amount>]
+  stats:
+    description: Show player stats
+    usage: /stats [player]
+  pinkshop:
+    description: Admin command
+    usage: /pinkshop reload
+permissions:
+  pinkshop.admin:
+    description: Use /eco, /setspawn and /pinkshop reload
+    default: op
+  pinkshop.tpahere.all:
+    description: Use /tpahere all
+    default: op
+  pinkshop.rtp.bypass:
+    description: Skip the /rtp cooldown
+    default: op
+  pinkshop.ah.unlimited:
+    description: No auction listing limit
+    default: op
+  pinkshop.homes.unlimited:
+    description: No home limit
+    default: op
